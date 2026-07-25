@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Rupam Datta 👋
 
-<!--
-**Rupam7001/Rupam7001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Data Associate at Numerator with a passion for Data Analytics and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving real-world problems using data and continuously learning new technologies.
+
+### 🚀 Currently Learning
+- Python
+- SQL
+- Power BI
+- Tableau
+- Generative AI
+
+### 🛠 Tech Stack
+- Python
+- SQL
+- Power BI
+- Tableau
+- Excel
+- Git & GitHub
+
+### 🎯 2026 Goals
+- Build real-world Data Analytics projects
+- Master SQL and Python
+- Create interactive Power BI dashboards
+- Contribute to open-source projects
+- Grow into a Data Analyst role
+
+### 🌐 Connect with Me
+
+- 💼 LinkedIn: *(Add your LinkedIn URL here)*
+- 📧 Email: *(Add your email if you're comfortable sharing it)*
+
+> *"Data tells a story. I'm here to uncover it."*
