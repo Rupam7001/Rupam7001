@@ -30,7 +30,7 @@ I enjoy solving real-world problems using data and continuously learning new tec
 
 ### 🌐 Connect with Me
 
-- 💼 LinkedIn: *(Add your LinkedIn URL here)*
-- 📧 Email: *(Add your email if you're comfortable sharing it)*
+- 💼 LinkedIn: www.linkedin.com/in/rupam-datta-059872194
+- 📧 Email: rupamdatta23@gmail.com
 
 > *"Data tells a story. I'm here to uncover it."*
